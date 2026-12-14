@@ -20,3 +20,7 @@ base:
   'G@kernel:Linux and not G@virtual:physical and not G@os:XCP-ng':
     - match: compound
     - haveged
+
+  'G@os:AlmaLinux':
+    - match: compound
+    - dnf-automatic
